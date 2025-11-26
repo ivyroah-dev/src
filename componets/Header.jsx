@@ -10,6 +10,7 @@ import "./Header.css";
 
 function Header({ pageTitle }) {
   const { user } = useAuth();
+  
   const [userData, setUserData] = useState(null);
   const navigate = useNavigate("");
 
