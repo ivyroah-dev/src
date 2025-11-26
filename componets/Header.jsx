@@ -24,6 +24,7 @@ function Header({ pageTitle }) {
           if (userSnap.exists()) {
             setUserData(userSnap.data());
           } else {
+            
             console.warn("Usuário não encontrado no Firestore");
           }
         } catch (error) {
