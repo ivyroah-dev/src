@@ -24,7 +24,7 @@ function Header({ pageTitle }) {
           if (userSnap.exists()) {
             setUserData(userSnap.data());
           } else {
-            
+
             console.warn("Usuário não encontrado no Firestore");
           }
         } catch (error) {
@@ -37,6 +37,7 @@ function Header({ pageTitle }) {
   }, [user]);
 
   const handleSignOut = async () => {
+    
     if (window.confirm("Realmente deseja sair?")) {
       try {
         await auth.signOut();
